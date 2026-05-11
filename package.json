@@ -1,0 +1,12 @@
+{
+    "dependencies": {
+        "@tailwindcss/vite": "^4.2.4",
+        "animate.css": "^4.1.1",
+        "lucide-react": "^1.14.0",
+        "tailwindcss": "^4.2.4"
+    },
+    "scripts": {
+        "dev": "vite",
+        "test": "echo \"Error: no test specified\" && exit 1"
+    }
+}
